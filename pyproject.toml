@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mailxoft"
+dynamic = ["version"]
+description = "Python SDK for the Mailxoft email API. Zero dependencies."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.8"
+authors = [{ name = "Playxoft" }]
+keywords = ["mailxoft", "email", "transactional-email", "email-api", "amazon-ses", "otp", "magic-link", "webhooks"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Communications :: Email",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://mail.playxoft.com"
+Documentation = "https://mail.playxoft.com/docs"
+Source = "https://github.com/playxoft/mailxoft-python"
+Changelog = "https://github.com/playxoft/mailxoft-python/blob/main/CHANGELOG.md"
+
+[tool.hatch.version]
+path = "mailxoft/_version.py"
+
+[tool.hatch.build.targets.sdist]
+include = ["mailxoft", "tests", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["mailxoft"]
