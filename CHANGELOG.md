@@ -14,4 +14,4 @@ The first release.
 - `verify_webhook` checks the `Mailxoft-Signature` header of a webhook and returns the event.
 - `MailxoftError` with `status`, `code`, `message`, `docs`, `details`, `request_id` and `retry_after`.
 - Retries with backoff for 429, 5xx, network errors and timeouts, and an `Idempotency-Key` on every send so retries never send twice.
-- Standard library only, typed (`py.typed`), Python 3.8 and newer.
+- Standard library only, typed (`py.typed`), Python 3.10 and newer.

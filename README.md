@@ -1,6 +1,6 @@
 # Mailxoft Python SDK
 
-The Python library for the [Mailxoft](https://mail.playxoft.com) email API. It uses the standard library only (no dependencies), is fully typed, and runs on Python 3.8 and newer.
+The Python library for the [Mailxoft](https://mail.playxoft.com) email API. It uses the standard library only (no dependencies), is fully typed, and runs on Python 3.10 and newer.
 
 ## Install
 
